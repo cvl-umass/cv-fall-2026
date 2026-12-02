@@ -184,6 +184,9 @@
 - date: 12/1
   lecturer: Subhransu
   title: Attention and transformers
+  slides: "https://umass-my.sharepoint.com/:b:/r/personal/smaji_umass_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsmaji%5Fumass%5Fedu%2FDocuments%2FTeaching%2Fcv%2Dslides%2Dfall%2D26%2Fpdf%2Flec20%5Fattention%5Fand%5Ftransformers%2Epdf&parent=%2Fpersonal%2Fsmaji%5Fumass%5Fedu%2FDocuments%2FTeaching%2Fcv%2Dslides%2Dfall%2D26%2Fpdf&share=cQrl%2Dfbla1QMTIJvQh9kct%2DtEgUDobKZgn%5FbXR2ijYc35BEkug"
+  readings:
+    - <a href="https://arxiv.org/abs/1409.0473">Align and translate</a>, <a href="https://arxiv.org/abs/1706.03762">Attention is all you need</a>
 
 - date: 12/3
   title: Self-supervised learning
