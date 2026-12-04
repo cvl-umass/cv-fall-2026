@@ -190,9 +190,11 @@
 
 - date: 12/3
   title: Self-supervised learning
+  slides: "https://umass-my.sharepoint.com/:b:/r/personal/smaji_umass_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsmaji%5Fumass%5Fedu%2FDocuments%2FTeaching%2Fcv%2Dslides%2Dfall%2D26%2Fpdf%2Flec21%5Fself%5Fsupervised%5Flearning%2Epdf&parent=%2Fpersonal%2Fsmaji%5Fumass%5Fedu%2FDocuments%2FTeaching%2Fcv%2Dslides%2Dfall%2D26%2Fpdf&share=cQqta86otYnGToW%2DBHHw4DuTEgUDeKMp6aeeaBSA2uznrP8sBw"
   readings:
     - Colorization [<a href="https://arxiv.org/abs/1603.08511">1</a>, <a href="https://arxiv.org/abs/1603.06668">2</a>], <a href="https://arxiv.org/abs/1505.05192">Context</a>, <a href="https://arxiv.org/abs/1603.09246">Jigsaw</a>, <a href="https://arxiv.org/abs/1803.07728">Rotation</a>
-    - <a href="https://openaccess.thecvf.com/content_CVPR_2020/html/He_Momentum_Contrast_for_Unsupervised_Visual_Representation_Learning_CVPR_2020_paper.html">MOCO</a>, <a href="https://arxiv.org/abs/2002.05709">SimCLR</a>, <a href="https://arxiv.org/abs/2006.07733">BYOL</a>
+    - <a href="https://openaccess.thecvf.com/content_CVPR_2020/html/He_Momentum_Contrast_for_Unsupervised_Visual_Representation_Learning_CVPR_2020_paper.html">MOCO</a>, <a href="https://arxiv.org/abs/2002.05709">SimCLR</a>, <a href="https://arxiv.org/abs/2006.07733">BYOL</a>, <a href="https://arxiv.org/abs/2508.10104">DINO</a>, <a href="https://arxiv.org/abs/2111.06377">MAE</a>
+    - <a href="https://arxiv.org/abs/2412.14428">WildSAT</a>, <a href="https://arxiv.org/abs/2611.09880">ZeoBench</a>
 
 - date: 12/8
   title: "Midterm 2: modern vision"
